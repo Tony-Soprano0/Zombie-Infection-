@@ -4,6 +4,10 @@ You play **the Subject**, a lab experiment that breaks out of a research tower i
 You run and jump through seven floors from left to right, stomp and bite the staff, survive security, beat
 **Adam Smasher**, then take down **the Director**.
 
+## Watch the Trailer
+
+[![Watch the trailer](https://img.youtube.com/vi/9ZC2-KKcpQ0/maxresdefault.jpg)](https://youtu.be/9ZC2-KKcpQ0)
+
 ## Play it now
 Run `Build/ZombieInfection.exe` (Windows). The window opens at 1280x720.
 
