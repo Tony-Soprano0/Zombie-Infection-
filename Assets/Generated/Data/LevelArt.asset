@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14290bbad5bba8d42b42323bd759a014, type: 3}
+  m_Name: LevelArt
+  m_EditorClassIdentifier: Assembly-CSharp::LevelArt
+  single: {fileID: 11400000, guid: 01ae355a3de94ac47bcf0d8fc830e7d7, type: 2}
+  top: {fileID: 11400000, guid: 3c08f06bb3aa26f4d8c1a0ad59c1ca3a, type: 2}
+  topLeft: {fileID: 11400000, guid: 7bc750cfa2925ad4d98d0ebafc163da2, type: 2}
+  topRight: {fileID: 11400000, guid: a9a4ad299ec864f49bce8f63969468df, type: 2}
+  center: {fileID: 11400000, guid: 342635e4fe185044c87ab591a5ffaf41, type: 2}
+  left: {fileID: 11400000, guid: 8b5ff447d39f545468808d84f7d436ae, type: 2}
+  right: {fileID: 11400000, guid: 840a1726422ada8458f4629c7775509e, type: 2}
+  bottom: {fileID: 11400000, guid: ea165398969505f4588fc062b83e0ea0, type: 2}
+  bottomLeft: {fileID: 11400000, guid: 605011775ced1a94a9580fe87b46737b, type: 2}
+  bottomRight: {fileID: 11400000, guid: 7176751bcf673674d8f56af5b8b4e231, type: 2}
+  columnTop: {fileID: 11400000, guid: 53f68500dfea3664a8612b536353f469, type: 2}
+  columnMiddle: {fileID: 11400000, guid: 3622b32f275db214faa89c9e7378c4b2, type: 2}
+  columnBottom: {fileID: 11400000, guid: b97faba8b6703624fb5b590f9b9a1edb, type: 2}
+  platformLeft: {fileID: 11400000, guid: 0067ec40c23ffa24ba403bc8415884c7, type: 2}
+  platformMiddle: {fileID: 11400000, guid: 84746e4d70d742e40a1d1de1c6fc68ba, type: 2}
+  platformRight: {fileID: 11400000, guid: dc81d87679be9734ba2bd282acbbf946, type: 2}
+  floorProps:
+  - {fileID: 21300000, guid: e246fa9f45377f24d8df130b328bc844, type: 3}
+  - {fileID: 21300000, guid: cc565a536fdabce4ca0ad80f410de1ad, type: 3}
+  - {fileID: 21300000, guid: 4c6ea44dff5b60c43a5c38d6732306fe, type: 3}
+  - {fileID: 21300000, guid: 8bc09f4f478a1f342835862d98d1a54e, type: 3}
+  - {fileID: 21300000, guid: 755b259c9c73c634594576fb183c9f00, type: 3}
+  - {fileID: 21300000, guid: 46942783615793a4e846d336a0eb3807, type: 3}
+  - {fileID: 21300000, guid: 0d3fe416774736f4eb975c3c22c45109, type: 3}
+  - {fileID: 21300000, guid: b3e94b5e21bec7249a6c1eceb04602f6, type: 3}
+  - {fileID: 21300000, guid: 3c58c2a234310704193bea794bff455a, type: 3}
+  - {fileID: 21300000, guid: 1f1a895cf2e27ec43831dbebf5d8eb5d, type: 3}
+  - {fileID: 21300000, guid: 005a4f0ff0a76fa459493d69d64cfb83, type: 3}
+  - {fileID: 21300000, guid: d59b14bb3b9952d40ba1790b02a52baf, type: 3}
+  ceilingProps:
+  - {fileID: 21300000, guid: 90297b8325bb0754885bc05205e0d133, type: 3}
+  - {fileID: 21300000, guid: a3298e8bd1ceb1e45a62e2b28da5fa7b, type: 3}
+  - {fileID: 21300000, guid: e1a4f9cc28bb4e34899ea116c5198b6e, type: 3}
+  - {fileID: 21300000, guid: 5db13b6b13610974fb76879a8c2711c9, type: 3}
+  wallProps:
+  - {fileID: 21300000, guid: 7fa751fd633484c409068b6a23a458fc, type: 3}
+  - {fileID: 21300000, guid: 69a6188f6840dd149b0c8eeed68e4934, type: 3}
+  - {fileID: 21300000, guid: 2f28e68b7de4f194eb88b4a7cb647d92, type: 3}
+  - {fileID: 21300000, guid: 5cd912c58d31f2e4ba3dc870048f0c6d, type: 3}
+  - {fileID: 21300000, guid: dcdd8ac9be9989d4097da635421e283c, type: 3}
+  - {fileID: 21300000, guid: d097b930679619749922416bf48a7a34, type: 3}
+  - {fileID: 21300000, guid: e246fa9f45377f24d8df130b328bc844, type: 3}
+  - {fileID: 21300000, guid: 4c6ea44dff5b60c43a5c38d6732306fe, type: 3}
+  bossDoorClosed: {fileID: 21300000, guid: 60670f1f3c79dd04c84b3ff931121edf, type: 3}
+  bossDoorOpen: {fileID: 21300000, guid: 2d42f10c6f500c0478c29c30199cc686, type: 3}
+  hero: {fileID: 4934045897090711363, guid: 6df7bbfa3037a22469f0f9560ae11153, type: 3}
+  scientist: {fileID: 6797449364786093474, guid: 28c8dd360829a644eb51dbed23c4e30e, type: 3}
+  labRunner: {fileID: 9169488133024161083, guid: afd34ccdb624a9242a601e912bea00a4, type: 3}
+  guard: {fileID: 5527355881508417365, guid: 4c8d64eebb783564a96cf4468df8033e, type: 3}
+  heavy: {fileID: 8612423301000771968, guid: e4451075d49ff7e41aedab9e7b38beff, type: 3}
+  laserTrooper: {fileID: 2504184145095706638, guid: 2e46b0a3142c5ce4a8a110947a9a4f35, type: 3}
+  smasher: {fileID: 5695491862773197194, guid: d121abf17513e0b46819525f378c80a5, type: 3}
+  director: {fileID: 8584435765549594117, guid: 927a596924d32cc49881e7125a50c9ec, type: 3}
+  crate: {fileID: 3909613208118024426, guid: 18178e36a3662e64c8e560d30fe226cb, type: 3}
+  vial: {fileID: 990138876837500936, guid: 0f4615d6875f33f409899c19e5462c8f, type: 3}
+  medkit: {fileID: 8089298631476617528, guid: 1a342d3e2e511d744a62f258e5c37fd6, type: 3}
+  keycard: {fileID: 0}
+  checkpoint: {fileID: 4654072141320194128, guid: 878e644ae01c93d439215726262623dc, type: 3}
+  lift: {fileID: 6575781117602602061, guid: ca736cbe811eab940a1781e08104871e, type: 3}
+  movingPlatform: {fileID: 7723507049789799603, guid: 817dc982a0e5ce44e9ce4d07b59bec90, type: 3}
+  sedativeGas: {fileID: 8507844945820357196, guid: f8b54f05913c2434db8c8c556a8ffaea, type: 3}
+  laserGrid: {fileID: 959607570187661452, guid: 489b3538c27c5a141a7e924e9e793912, type: 3}
+  turret: {fileID: 6898984247445827285, guid: cb0e3349b41b1894ea6199e705a75e55, type: 3}
+  securityDoor: {fileID: 2184754662870068409, guid: dfa1ff8ad7bc1a34389daa1e7a564d5d, type: 3}
+  bossGate: {fileID: 7938036488506845783, guid: 1299d2249cd99ea45ac7bf10d9bf1c04, type: 3}

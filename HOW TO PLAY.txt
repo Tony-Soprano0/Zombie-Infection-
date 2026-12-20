@@ -1,0 +1,35 @@
+ZOMBIE INFECTION - side-scrolling platformer
+=============================================
+
+Run ZombieInfection.exe (keep it in the same folder as the "ZombieInfection_Data" folder).
+If Windows SmartScreen warns you: click "More info" -> "Run anyway" (the game is not signed).
+
+CONTROLS
+  A / D (or arrow keys)   move
+  SPACE (or W / Up)        jump  (hold for a higher jump, tap for a short hop)
+  J                        Scratch  (fast, low damage)
+  K                        Bite     (slow, big damage)
+  ESC                      pause
+  A gamepad also works: left stick, A = jump, X = scratch, Y = bite, Start = pause.
+
+HOW TO WIN A FLOOR
+  1. Take down enough staff (the counter top-right, e.g. 4/6).
+     JUMP ON their heads, or Scratch / Bite them.
+  2. Reach the LIFT at the far right. Its light turns green when it is unlocked.
+
+TIPS
+  - Hit "!" crates from BELOW with your head: serum vials (score) or a med-kit (health).
+  - Touch a FLAG to save a checkpoint. If you die you can retry from it.
+  - Guards shoot low: jump over the bullets.
+  - Laser Troopers show an aiming line first. Move away before it locks.
+  - Green gas slows you down. Red laser grids switch on and off, so time your run.
+  - Floor 4: a guard drops the KEYCARD for the security door.
+  - Adam Smasher: jump over his charge. When he hits the wall he is STUNNED, so BITE him (K).
+    Jump over his slam shockwave too. You can't finish him off by stomping.
+  - Falling into a pit, running out of health or running out of time ends the attempt.
+    If the TIMER runs out, the whole floor restarts.
+
+Your progress is saved automatically (Continue / Level Select in the main menu).
+
+Non-commercial Cyberpunk fan project. No official art, music or logos.
+Art and sounds: Kenney.nl (CC0). Font: Rajdhani (SIL OFL). Music generated for this game.

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b959824a77e8c44b9a197a74c852d10, type: 3}
+  m_Name: PlayerTuning
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerTuning
+  runSpeed: 6
+  groundAcceleration: 60
+  airAcceleration: 35
+  jumpHeight: 2
+  timeToApex: 0.5
+  coyoteTime: 0.1
+  jumpBufferTime: 0.12
+  jumpCutMultiplier: 0.5
+  stompBounceSpeed: 7
+  maxFallSpeed: 16
+  maxHealth: 100
+  invulnerableTime: 1
+  contactDamage: 15
+  knockback: {x: 6, y: 5}
+  scratchDamage: 15
+  scratchCooldown: 0.25
+  scratchRange: 1
+  biteDamage: 45
+  biteCooldown: 0.9
+  biteRange: 0.8
+  stompDamageToBoss: 25
